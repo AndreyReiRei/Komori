@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-04T06:36:44.894Z",
+    "lastUpdated": "2026-12-05T14:56:27.272Z",
     "season": "fall",
     "seasonName": "🍂 Осень",
     "year": 2026,
@@ -26,7 +26,7 @@
       "duration": 24,
       "score": 8.5,
       "scoreRaw": 85,
-      "popularity": 119833,
+      "popularity": 120476,
       "genres": [
         "Драма",
         "Детектив"
@@ -58,7 +58,7 @@
       "duration": 24,
       "score": 8.8,
       "scoreRaw": 88,
-      "popularity": 116708,
+      "popularity": 117141,
       "genres": [
         "Экшен",
         "Приключения",
@@ -92,7 +92,7 @@
       "duration": 24,
       "score": 7.8,
       "scoreRaw": 78,
-      "popularity": 79536,
+      "popularity": 80913,
       "genres": [
         "Экшен",
         "Приключения",
@@ -126,7 +126,7 @@
       "duration": 23,
       "score": 7.6,
       "scoreRaw": 76,
-      "popularity": 63185,
+      "popularity": 64112,
       "genres": [
         "Драма",
         "Романтика"
@@ -158,7 +158,7 @@
       "duration": 24,
       "score": 7.5,
       "scoreRaw": 75,
-      "popularity": 60496,
+      "popularity": 61060,
       "genres": [
         "Комедия",
         "Ecchi",
@@ -176,39 +176,6 @@
       "order": 5
     },
     {
-      "id": "anilist-159042",
-      "title": "Reincarnated as a Sword Season 2",
-      "nativeTitle": "転生したら剣でした 第2期",
-      "excerpt": "The second season of Tensei Shitara Ken Deshita. Note: Each episode was streamed one week in advance of the TV broadcast starting on October 1, 2026 on Abema. Regular broadcasting began on October 8,...",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx159042-GGFwlDskc5vR.png",
-      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx159042-GGFwlDskc5vR.png",
-      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/159042-X0mqyaUFBkms.jpg",
-      "type": "🌐 ONA",
-      "format": "ONA",
-      "status": "▶️ Выходит",
-      "episodes": "12 эп.",
-      "episodesCount": 12,
-      "duration": 23,
-      "score": 7.5,
-      "scoreRaw": 75,
-      "popularity": 58981,
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези"
-      ],
-      "studios": [
-        "NBCUniversal Entertainment Japan",
-        "C2C"
-      ],
-      "source": "AniList",
-      "sourceUrl": "https://anilist.co/anime/159042",
-      "trailerUrl": "https://www.youtube.com/watch?v=kbtRqqa2GyA",
-      "season": "FALL",
-      "seasonYear": 2026,
-      "order": 6
-    },
-    {
       "id": "anilist-207329",
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
       "nativeTitle": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
@@ -224,7 +191,7 @@
       "duration": 24,
       "score": 7.4,
       "scoreRaw": 74,
-      "popularity": 58864,
+      "popularity": 59543,
       "genres": [
         "Приключения",
         "Комедия",
@@ -238,6 +205,39 @@
       "source": "AniList",
       "sourceUrl": "https://anilist.co/anime/207329",
       "trailerUrl": "https://www.youtube.com/watch?v=BJXBr_aFF8s",
+      "season": "FALL",
+      "seasonYear": 2026,
+      "order": 6
+    },
+    {
+      "id": "anilist-159042",
+      "title": "Reincarnated as a Sword Season 2",
+      "nativeTitle": "転生したら剣でした 第2期",
+      "excerpt": "The second season of Tensei Shitara Ken Deshita. Note: Each episode was streamed one week in advance of the TV broadcast starting on October 1, 2026 on Abema. Regular broadcasting began on October 8,...",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx159042-GGFwlDskc5vR.png",
+      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx159042-GGFwlDskc5vR.png",
+      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/159042-X0mqyaUFBkms.jpg",
+      "type": "🌐 ONA",
+      "format": "ONA",
+      "status": "▶️ Выходит",
+      "episodes": "12 эп.",
+      "episodesCount": 12,
+      "duration": 23,
+      "score": 7.5,
+      "scoreRaw": 75,
+      "popularity": 59252,
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези"
+      ],
+      "studios": [
+        "NBCUniversal Entertainment Japan",
+        "C2C"
+      ],
+      "source": "AniList",
+      "sourceUrl": "https://anilist.co/anime/159042",
+      "trailerUrl": "https://www.youtube.com/watch?v=kbtRqqa2GyA",
       "season": "FALL",
       "seasonYear": 2026,
       "order": 7
@@ -258,7 +258,7 @@
       "duration": 24,
       "score": 8.2,
       "scoreRaw": 82,
-      "popularity": 56249,
+      "popularity": 56489,
       "genres": [
         "Романтика",
         "Повседневность",
@@ -276,43 +276,43 @@
       "order": 8
     },
     {
-      "id": "anilist-210482",
-      "title": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
-      "nativeTitle": "ジョジョの奇妙な冒険 スティール・ボール・ラン 2nd＆3rd STAGE",
-      "excerpt": "In the 2nd STAGE, a desert crossing spanning roughly 750 miles- the land that Johnny Joestar and Gyro Zeppeli must challenge, is home to the area that is feared as the \"Devil's Palm.\" In 1875, a threa...",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210482-P1VNKbqdJ6Zj.jpg",
-      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx210482-P1VNKbqdJ6Zj.jpg",
-      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/210482-pYAD0IbzNbgS.jpg",
-      "type": "🌐 ONA",
-      "format": "ONA",
+      "id": "anilist-213805",
+      "title": "The Ramparts of Ice Season 2",
+      "nativeTitle": "氷の城壁 第2期",
+      "excerpt": "Koyuki, the isolated girl; Miki, the former school idol; Minato, the guy with no concept of personal space; and Youta, the gentle basketball player. Clumsy, frustrating, yet deeply endearing — this co...",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213805-Nokui3uWlIlw.png",
+      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213805-Nokui3uWlIlw.png",
+      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/213805-DKKoBepaY2bj.jpg",
+      "type": "📺 Сериал",
+      "format": "TV",
       "status": "▶️ Выходит",
-      "episodes": "11 эп.",
-      "episodesCount": 11,
-      "duration": 23,
-      "score": 8.6,
-      "scoreRaw": 86,
-      "popularity": 55437,
+      "episodes": "13 эп.",
+      "episodesCount": 13,
+      "duration": 25,
+      "score": 8.3,
+      "scoreRaw": 83,
+      "popularity": 44548,
       "genres": [
-        "Экшен",
-        "Приключения",
+        "Комедия",
         "Драма",
-        "Детектив"
+        "Романтика",
+        "Повседневность"
       ],
       "studios": [
-        "david production",
-        "Warner Bros. Japan"
+        "Studio KAI",
+        "TBS"
       ],
       "source": "AniList",
-      "sourceUrl": "https://anilist.co/anime/210482",
-      "trailerUrl": "https://www.youtube.com/watch?v=jXtG_lcR9P4",
+      "sourceUrl": "https://anilist.co/anime/213805",
+      "trailerUrl": "https://www.youtube.com/watch?v=VvzeL7UMCE8",
       "season": "FALL",
       "seasonYear": 2026,
       "order": 9
     }
   ],
   "debug": {
-    "fetchDuration": 194,
-    "timestamp": 1796366204894,
-    "nextUpdate": "2026-12-05T06:36:44.894Z"
+    "fetchDuration": 228,
+    "timestamp": 1796482587272,
+    "nextUpdate": "2026-12-06T14:56:27.272Z"
   }
 }
