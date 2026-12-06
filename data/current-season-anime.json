@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-05T14:56:27.272Z",
+    "lastUpdated": "2026-12-06T14:55:06.258Z",
     "season": "fall",
     "seasonName": "🍂 Осень",
     "year": 2026,
@@ -26,7 +26,7 @@
       "duration": 24,
       "score": 8.5,
       "scoreRaw": 85,
-      "popularity": 120476,
+      "popularity": 120851,
       "genres": [
         "Драма",
         "Детектив"
@@ -58,11 +58,9 @@
       "duration": 24,
       "score": 8.8,
       "scoreRaw": 88,
-      "popularity": 117141,
+      "popularity": 117604,
       "genres": [
         "Экшен",
-        "Приключения",
-        "Комедия",
         "Фэнтези"
       ],
       "studios": [
@@ -92,7 +90,7 @@
       "duration": 24,
       "score": 7.8,
       "scoreRaw": 78,
-      "popularity": 80913,
+      "popularity": 81612,
       "genres": [
         "Экшен",
         "Приключения",
@@ -126,7 +124,7 @@
       "duration": 23,
       "score": 7.6,
       "scoreRaw": 76,
-      "popularity": 64112,
+      "popularity": 64658,
       "genres": [
         "Драма",
         "Романтика"
@@ -158,7 +156,7 @@
       "duration": 24,
       "score": 7.5,
       "scoreRaw": 75,
-      "popularity": 61060,
+      "popularity": 61610,
       "genres": [
         "Комедия",
         "Ecchi",
@@ -189,9 +187,9 @@
       "episodes": "12 эп.",
       "episodesCount": 12,
       "duration": 24,
-      "score": 7.4,
-      "scoreRaw": 74,
-      "popularity": 59543,
+      "score": 7.3,
+      "scoreRaw": 73,
+      "popularity": 59793,
       "genres": [
         "Приключения",
         "Комедия",
@@ -225,7 +223,7 @@
       "duration": 23,
       "score": 7.5,
       "scoreRaw": 75,
-      "popularity": 59252,
+      "popularity": 59345,
       "genres": [
         "Экшен",
         "Приключения",
@@ -258,7 +256,7 @@
       "duration": 24,
       "score": 8.2,
       "scoreRaw": 82,
-      "popularity": 56489,
+      "popularity": 56622,
       "genres": [
         "Романтика",
         "Повседневность",
@@ -291,7 +289,7 @@
       "duration": 25,
       "score": 8.3,
       "scoreRaw": 83,
-      "popularity": 44548,
+      "popularity": 44723,
       "genres": [
         "Комедия",
         "Драма",
@@ -311,8 +309,8 @@
     }
   ],
   "debug": {
-    "fetchDuration": 228,
-    "timestamp": 1796482587272,
-    "nextUpdate": "2026-12-06T14:56:27.272Z"
+    "fetchDuration": 286,
+    "timestamp": 1796568906258,
+    "nextUpdate": "2026-12-07T14:55:06.258Z"
   }
 }
