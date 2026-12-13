@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-12T21:19:13.776Z",
+    "lastUpdated": "2026-12-13T20:39:04.785Z",
     "season": "fall",
     "seasonName": "🍂 Осень",
     "year": 2026,
@@ -26,7 +26,7 @@
       "duration": 24,
       "score": 8.5,
       "scoreRaw": 85,
-      "popularity": 122845,
+      "popularity": 123227,
       "genres": [
         "Драма",
         "Детектив"
@@ -58,7 +58,7 @@
       "duration": 24,
       "score": 8.8,
       "scoreRaw": 88,
-      "popularity": 119434,
+      "popularity": 119867,
       "genres": [
         "Экшен",
         "Фэнтези"
@@ -73,40 +73,6 @@
       "season": "FALL",
       "seasonYear": 2026,
       "order": 2
-    },
-    {
-      "id": "anilist-212888",
-      "title": "Overgeared",
-      "nativeTitle": "テムパル～アイテムの力～",
-      "excerpt": "Sin Yeong-U (a.k.a. Grid), an unlucky man in life and a low-level player in the popular VR game “Satisfy,” finds a powerful item that earns him a rare legendary class title: “Pagma’s Successor.” He’s...",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212888-NhyvqPt5aIuJ.jpg",
-      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212888-NhyvqPt5aIuJ.jpg",
-      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/212888-ZsnNegBCKXQq.jpg",
-      "type": "🌐 ONA",
-      "format": "ONA",
-      "status": "▶️ Выходит",
-      "episodes": "12 эп.",
-      "episodesCount": 12,
-      "duration": 24,
-      "score": 7.9,
-      "scoreRaw": 79,
-      "popularity": 86730,
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Комедия",
-        "Фэнтези"
-      ],
-      "studios": [
-        "J.C.STAFF",
-        "Pony Canyon"
-      ],
-      "source": "AniList",
-      "sourceUrl": "https://anilist.co/anime/212888",
-      "trailerUrl": "https://www.youtube.com/watch?v=e1Km0FqUZl0",
-      "season": "FALL",
-      "seasonYear": 2026,
-      "order": 3
     },
     {
       "id": "anilist-205909",
@@ -124,7 +90,7 @@
       "duration": 23,
       "score": 7.6,
       "scoreRaw": 76,
-      "popularity": 67332,
+      "popularity": 67806,
       "genres": [
         "Драма",
         "Романтика"
@@ -138,7 +104,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=Ex9LrBK-7hk",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 4
+      "order": 3
     },
     {
       "id": "anilist-191656",
@@ -156,7 +122,7 @@
       "duration": 24,
       "score": 7.5,
       "scoreRaw": 75,
-      "popularity": 63825,
+      "popularity": 64299,
       "genres": [
         "Комедия",
         "Ecchi",
@@ -171,7 +137,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=VTRVLnzhl90",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 5
+      "order": 4
     },
     {
       "id": "anilist-207329",
@@ -189,7 +155,7 @@
       "duration": 24,
       "score": 7.3,
       "scoreRaw": 73,
-      "popularity": 61874,
+      "popularity": 62116,
       "genres": [
         "Приключения",
         "Комедия",
@@ -205,7 +171,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=BJXBr_aFF8s",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 6
+      "order": 5
     },
     {
       "id": "anilist-159042",
@@ -223,7 +189,7 @@
       "duration": 23,
       "score": 7.5,
       "scoreRaw": 75,
-      "popularity": 60060,
+      "popularity": 60154,
       "genres": [
         "Экшен",
         "Приключения",
@@ -238,7 +204,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=kbtRqqa2GyA",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 7
+      "order": 6
     },
     {
       "id": "anilist-189123",
@@ -256,7 +222,7 @@
       "duration": 24,
       "score": 8.3,
       "scoreRaw": 83,
-      "popularity": 57605,
+      "popularity": 57725,
       "genres": [
         "Романтика",
         "Повседневность",
@@ -271,7 +237,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=hJ6Y8PAOUk8",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 8
+      "order": 7
     },
     {
       "id": "anilist-213805",
@@ -289,7 +255,7 @@
       "duration": 25,
       "score": 8.4,
       "scoreRaw": 84,
-      "popularity": 45955,
+      "popularity": 46139,
       "genres": [
         "Комедия",
         "Драма",
@@ -305,12 +271,46 @@
       "trailerUrl": "https://www.youtube.com/watch?v=VvzeL7UMCE8",
       "season": "FALL",
       "seasonYear": 2026,
+      "order": 8
+    },
+    {
+      "id": "anilist-178083",
+      "title": "Tokyo Revengers: War of the Three Titans Arc",
+      "nativeTitle": "東京リベンジャーズ 三天戦争編",
+      "excerpt": "Sequel to Tokyo Revengers: Tenjiku-hen.",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178083-bg7pg6TCHwtG.jpg",
+      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx178083-bg7pg6TCHwtG.jpg",
+      "bannerImage": null,
+      "type": "📺 Сериал",
+      "format": "TV",
+      "status": "▶️ Выходит",
+      "episodes": "13 эп.",
+      "episodesCount": 13,
+      "duration": 24,
+      "score": 7.8,
+      "scoreRaw": 78,
+      "popularity": 43449,
+      "genres": [
+        "Экшен",
+        "Драма",
+        "Романтика",
+        "Сверхъестественное"
+      ],
+      "studios": [
+        "Pony Canyon",
+        "LIDENFILMS"
+      ],
+      "source": "AniList",
+      "sourceUrl": "https://anilist.co/anime/178083",
+      "trailerUrl": "https://www.youtube.com/watch?v=Nm21TTXUkf4",
+      "season": "FALL",
+      "seasonYear": 2026,
       "order": 9
     }
   ],
   "debug": {
-    "fetchDuration": 121,
-    "timestamp": 1797110353776,
-    "nextUpdate": "2026-12-13T21:19:13.776Z"
+    "fetchDuration": 163,
+    "timestamp": 1797194344785,
+    "nextUpdate": "2026-12-14T20:39:04.785Z"
   }
 }
