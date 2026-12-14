@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-13T20:39:04.785Z",
+    "lastUpdated": "2026-12-14T23:58:25.271Z",
     "season": "fall",
     "seasonName": "🍂 Осень",
     "year": 2026,
@@ -26,7 +26,7 @@
       "duration": 24,
       "score": 8.5,
       "scoreRaw": 85,
-      "popularity": 123227,
+      "popularity": 123635,
       "genres": [
         "Драма",
         "Детектив"
@@ -58,7 +58,7 @@
       "duration": 24,
       "score": 8.8,
       "scoreRaw": 88,
-      "popularity": 119867,
+      "popularity": 120281,
       "genres": [
         "Экшен",
         "Фэнтези"
@@ -90,7 +90,7 @@
       "duration": 23,
       "score": 7.6,
       "scoreRaw": 76,
-      "popularity": 67806,
+      "popularity": 68260,
       "genres": [
         "Драма",
         "Романтика"
@@ -122,7 +122,7 @@
       "duration": 24,
       "score": 7.5,
       "scoreRaw": 75,
-      "popularity": 64299,
+      "popularity": 64755,
       "genres": [
         "Комедия",
         "Ecchi",
@@ -155,7 +155,7 @@
       "duration": 24,
       "score": 7.3,
       "scoreRaw": 73,
-      "popularity": 62116,
+      "popularity": 62341,
       "genres": [
         "Приключения",
         "Комедия",
@@ -189,7 +189,7 @@
       "duration": 23,
       "score": 7.5,
       "scoreRaw": 75,
-      "popularity": 60154,
+      "popularity": 60262,
       "genres": [
         "Экшен",
         "Приключения",
@@ -222,7 +222,7 @@
       "duration": 24,
       "score": 8.3,
       "scoreRaw": 83,
-      "popularity": 57725,
+      "popularity": 57984,
       "genres": [
         "Романтика",
         "Повседневность",
@@ -255,7 +255,7 @@
       "duration": 25,
       "score": 8.4,
       "scoreRaw": 84,
-      "popularity": 46139,
+      "popularity": 46323,
       "genres": [
         "Комедия",
         "Драма",
@@ -289,7 +289,7 @@
       "duration": 24,
       "score": 7.8,
       "scoreRaw": 78,
-      "popularity": 43449,
+      "popularity": 43572,
       "genres": [
         "Экшен",
         "Драма",
@@ -309,8 +309,8 @@
     }
   ],
   "debug": {
-    "fetchDuration": 163,
-    "timestamp": 1797194344785,
-    "nextUpdate": "2026-12-14T20:39:04.785Z"
+    "fetchDuration": 320,
+    "timestamp": 1797292705271,
+    "nextUpdate": "2026-12-15T23:58:25.271Z"
   }
 }
