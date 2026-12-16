@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-14T23:58:25.271Z",
+    "lastUpdated": "2026-12-16T01:45:34.855Z",
     "season": "fall",
     "seasonName": "🍂 Осень",
     "year": 2026,
@@ -26,7 +26,7 @@
       "duration": 24,
       "score": 8.5,
       "scoreRaw": 85,
-      "popularity": 123635,
+      "popularity": 123964,
       "genres": [
         "Драма",
         "Детектив"
@@ -58,7 +58,7 @@
       "duration": 24,
       "score": 8.8,
       "scoreRaw": 88,
-      "popularity": 120281,
+      "popularity": 120589,
       "genres": [
         "Экшен",
         "Фэнтези"
@@ -88,9 +88,9 @@
       "episodes": "12 эп.",
       "episodesCount": 12,
       "duration": 23,
-      "score": 7.6,
-      "scoreRaw": 76,
-      "popularity": 68260,
+      "score": 7.7,
+      "scoreRaw": 77,
+      "popularity": 68654,
       "genres": [
         "Драма",
         "Романтика"
@@ -122,7 +122,7 @@
       "duration": 24,
       "score": 7.5,
       "scoreRaw": 75,
-      "popularity": 64755,
+      "popularity": 65121,
       "genres": [
         "Комедия",
         "Ecchi",
@@ -155,7 +155,7 @@
       "duration": 24,
       "score": 7.3,
       "scoreRaw": 73,
-      "popularity": 62341,
+      "popularity": 62527,
       "genres": [
         "Приключения",
         "Комедия",
@@ -189,7 +189,7 @@
       "duration": 23,
       "score": 7.5,
       "scoreRaw": 75,
-      "popularity": 60262,
+      "popularity": 60341,
       "genres": [
         "Экшен",
         "Приключения",
@@ -222,7 +222,7 @@
       "duration": 24,
       "score": 8.3,
       "scoreRaw": 83,
-      "popularity": 57984,
+      "popularity": 58159,
       "genres": [
         "Романтика",
         "Повседневность",
@@ -255,7 +255,7 @@
       "duration": 25,
       "score": 8.4,
       "scoreRaw": 84,
-      "popularity": 46323,
+      "popularity": 46506,
       "genres": [
         "Комедия",
         "Драма",
@@ -289,7 +289,7 @@
       "duration": 24,
       "score": 7.8,
       "scoreRaw": 78,
-      "popularity": 43572,
+      "popularity": 43665,
       "genres": [
         "Экшен",
         "Драма",
@@ -309,8 +309,8 @@
     }
   ],
   "debug": {
-    "fetchDuration": 320,
-    "timestamp": 1797292705271,
-    "nextUpdate": "2026-12-15T23:58:25.271Z"
+    "fetchDuration": 144,
+    "timestamp": 1797385534855,
+    "nextUpdate": "2026-12-17T01:45:34.855Z"
   }
 }
