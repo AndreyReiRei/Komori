@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-16T16:30:12.435Z",
+    "lastUpdated": "2026-12-17T12:07:27.766Z",
     "season": "fall",
     "seasonName": "🍂 Осень",
     "year": 2026,
@@ -26,7 +26,7 @@
       "duration": 24,
       "score": 8.5,
       "scoreRaw": 85,
-      "popularity": 124238,
+      "popularity": 124513,
       "genres": [
         "Драма",
         "Детектив"
@@ -58,7 +58,7 @@
       "duration": 24,
       "score": 8.8,
       "scoreRaw": 88,
-      "popularity": 120832,
+      "popularity": 121072,
       "genres": [
         "Экшен",
         "Фэнтези"
@@ -90,7 +90,7 @@
       "duration": 23,
       "score": 7.7,
       "scoreRaw": 77,
-      "popularity": 69027,
+      "popularity": 69341,
       "genres": [
         "Драма",
         "Романтика"
@@ -122,7 +122,7 @@
       "duration": 24,
       "score": 7.5,
       "scoreRaw": 75,
-      "popularity": 65452,
+      "popularity": 65728,
       "genres": [
         "Комедия",
         "Ecchi",
@@ -155,7 +155,7 @@
       "duration": 24,
       "score": 7.3,
       "scoreRaw": 73,
-      "popularity": 62969,
+      "popularity": 63353,
       "genres": [
         "Приключения",
         "Комедия",
@@ -174,39 +174,6 @@
       "order": 5
     },
     {
-      "id": "anilist-159042",
-      "title": "Reincarnated as a Sword Season 2",
-      "nativeTitle": "転生したら剣でした 第2期",
-      "excerpt": "The second season of Tensei Shitara Ken Deshita. Note: Each episode was streamed one week in advance of the TV broadcast starting on October 1, 2026 on Abema. Regular broadcasting began on October 8,...",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx159042-GGFwlDskc5vR.png",
-      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx159042-GGFwlDskc5vR.png",
-      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/159042-X0mqyaUFBkms.jpg",
-      "type": "🌐 ONA",
-      "format": "ONA",
-      "status": "▶️ Выходит",
-      "episodes": "12 эп.",
-      "episodesCount": 12,
-      "duration": 23,
-      "score": 7.5,
-      "scoreRaw": 75,
-      "popularity": 60420,
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези"
-      ],
-      "studios": [
-        "NBCUniversal Entertainment Japan",
-        "C2C"
-      ],
-      "source": "AniList",
-      "sourceUrl": "https://anilist.co/anime/159042",
-      "trailerUrl": "https://www.youtube.com/watch?v=kbtRqqa2GyA",
-      "season": "FALL",
-      "seasonYear": 2026,
-      "order": 6
-    },
-    {
       "id": "anilist-189123",
       "title": "Blue Box Season 2",
       "nativeTitle": "アオのハコ Season２",
@@ -222,7 +189,7 @@
       "duration": 24,
       "score": 8.3,
       "scoreRaw": 83,
-      "popularity": 58286,
+      "popularity": 58401,
       "genres": [
         "Романтика",
         "Повседневность",
@@ -237,7 +204,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=hJ6Y8PAOUk8",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 7
+      "order": 6
     },
     {
       "id": "anilist-213805",
@@ -255,7 +222,7 @@
       "duration": 25,
       "score": 8.4,
       "scoreRaw": 84,
-      "popularity": 46678,
+      "popularity": 46802,
       "genres": [
         "Комедия",
         "Драма",
@@ -271,7 +238,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=VvzeL7UMCE8",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 8
+      "order": 7
     },
     {
       "id": "anilist-178083",
@@ -289,7 +256,7 @@
       "duration": 24,
       "score": 7.8,
       "scoreRaw": 78,
-      "popularity": 43750,
+      "popularity": 43826,
       "genres": [
         "Экшен",
         "Драма",
@@ -305,12 +272,44 @@
       "trailerUrl": "https://www.youtube.com/watch?v=Nm21TTXUkf4",
       "season": "FALL",
       "seasonYear": 2026,
+      "order": 8
+    },
+    {
+      "id": "anilist-207191",
+      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+      "nativeTitle": "どうも、好きな人に惚れ薬を依頼された魔女です。",
+      "excerpt": "“Make me a love potion.” And with that single sentence, the Good Witch of the Lake’s secret crush on the dashing Sir Harij ends in heartbreak. Still, when he promises to help her gather the ingredient...",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207191-VgkIzfH92WoZ.jpg",
+      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx207191-VgkIzfH92WoZ.jpg",
+      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/207191-xYgpkCDnXc5m.jpg",
+      "type": "📺 Сериал",
+      "format": "TV",
+      "status": "▶️ Выходит",
+      "episodes": "12 эп.",
+      "episodesCount": 12,
+      "duration": 24,
+      "score": 7.7,
+      "scoreRaw": 77,
+      "popularity": 40931,
+      "genres": [
+        "Фэнтези",
+        "Романтика"
+      ],
+      "studios": [
+        "diomedéa",
+        "KADOKAWA"
+      ],
+      "source": "AniList",
+      "sourceUrl": "https://anilist.co/anime/207191",
+      "trailerUrl": "https://www.youtube.com/watch?v=hGRtocAh3iw",
+      "season": "FALL",
+      "seasonYear": 2026,
       "order": 9
     }
   ],
   "debug": {
-    "fetchDuration": 203,
-    "timestamp": 1797438612435,
-    "nextUpdate": "2026-12-17T16:30:12.435Z"
+    "fetchDuration": 132,
+    "timestamp": 1797509247766,
+    "nextUpdate": "2026-12-18T12:07:27.766Z"
   }
 }
