@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-23T12:54:28.747Z",
+    "lastUpdated": "2026-12-24T12:58:48.528Z",
     "season": "fall",
     "seasonName": "🍂 Осень",
     "year": 2026,
@@ -26,7 +26,7 @@
       "duration": 24,
       "score": 8.8,
       "scoreRaw": 88,
-      "popularity": 123212,
+      "popularity": 123488,
       "genres": [
         "Экшен",
         "Фэнтези"
@@ -58,7 +58,7 @@
       "duration": 23,
       "score": 7.7,
       "scoreRaw": 77,
-      "popularity": 71838,
+      "popularity": 72185,
       "genres": [
         "Драма",
         "Романтика"
@@ -90,7 +90,7 @@
       "duration": 24,
       "score": 7.5,
       "scoreRaw": 75,
-      "popularity": 67860,
+      "popularity": 68104,
       "genres": [
         "Комедия",
         "Ecchi",
@@ -123,7 +123,7 @@
       "duration": 24,
       "score": 8.3,
       "scoreRaw": 83,
-      "popularity": 59346,
+      "popularity": 59443,
       "genres": [
         "Романтика",
         "Повседневность",
@@ -156,7 +156,7 @@
       "duration": 25,
       "score": 8.4,
       "scoreRaw": 84,
-      "popularity": 48367,
+      "popularity": 48591,
       "genres": [
         "Комедия",
         "Драма",
@@ -190,7 +190,7 @@
       "duration": 24,
       "score": 7.8,
       "scoreRaw": 78,
-      "popularity": 44534,
+      "popularity": 44621,
       "genres": [
         "Экшен",
         "Драма",
@@ -209,39 +209,6 @@
       "order": 6
     },
     {
-      "id": "anilist-172192",
-      "title": "A Returner's Magic Should be Special Season 2",
-      "nativeTitle": "帰還者の魔法は特別です 第2期",
-      "excerpt": "In a land dominated by the formidable Shadow Worlds, most of humanity has been destroyed. To rescue their planet from impending doom, six brave heroes fight a perilous battle…and fail. But there’s a g...",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx172192-W7P5xEUaxF3y.jpg",
-      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx172192-W7P5xEUaxF3y.jpg",
-      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/172192-jibcmb7wdbzk.jpg",
-      "type": "📺 Сериал",
-      "format": "TV",
-      "status": "▶️ Выходит",
-      "episodes": "12 эп.",
-      "episodesCount": 12,
-      "duration": 24,
-      "score": 6.9,
-      "scoreRaw": 69,
-      "popularity": 40555,
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези"
-      ],
-      "studios": [
-        "Aniplex",
-        "Arvo Animation"
-      ],
-      "source": "AniList",
-      "sourceUrl": "https://anilist.co/anime/172192",
-      "trailerUrl": "https://www.youtube.com/watch?v=YBWOrQCB9r0",
-      "season": "FALL",
-      "seasonYear": 2026,
-      "order": 7
-    },
-    {
       "id": "anilist-206949",
       "title": "Nia Liston: The Merciless Maiden",
       "nativeTitle": "凶乱令嬢ニア・リストン",
@@ -257,7 +224,7 @@
       "duration": 24,
       "score": 7.3,
       "scoreRaw": 73,
-      "popularity": 38687,
+      "popularity": 38892,
       "genres": [
         "Экшен",
         "Фэнтези"
@@ -271,7 +238,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=gxG4vntLtbk",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 8
+      "order": 7
     },
     {
       "id": "anilist-186541",
@@ -289,7 +256,7 @@
       "duration": 24,
       "score": 6.8,
       "scoreRaw": 68,
-      "popularity": 37588,
+      "popularity": 37731,
       "genres": [
         "Экшен",
         "Комедия",
@@ -305,12 +272,45 @@
       "trailerUrl": "https://www.youtube.com/watch?v=Z9ofT53sz2U",
       "season": "FALL",
       "seasonYear": 2026,
+      "order": 8
+    },
+    {
+      "id": "anilist-206814",
+      "title": "Dragon Ball Super: Beerus",
+      "nativeTitle": "ドラゴンボール超 ビルス",
+      "excerpt": "Several years have passed since the fierce battle against Majin Buu, and Earth has finally regained a brief moment of peace. At the same time, Beerus, the God of Destruction, awakens from his long, de...",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206814-PVVzRbf1IQpe.jpg",
+      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206814-PVVzRbf1IQpe.jpg",
+      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206814-ARuwrZJAGONN.jpg",
+      "type": "📺 Сериал",
+      "format": "TV",
+      "status": "▶️ Выходит",
+      "episodes": "23 мин.",
+      "episodesCount": null,
+      "duration": 23,
+      "score": 8,
+      "scoreRaw": 80,
+      "popularity": 35807,
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фантастика"
+      ],
+      "studios": [
+        "Toei Animation",
+        "Shueisha"
+      ],
+      "source": "AniList",
+      "sourceUrl": "https://anilist.co/anime/206814",
+      "trailerUrl": "https://www.youtube.com/watch?v=CFgEL7ei8VE",
+      "season": "FALL",
+      "seasonYear": 2026,
       "order": 9
     }
   ],
   "debug": {
-    "fetchDuration": 143,
-    "timestamp": 1798030468747,
-    "nextUpdate": "2026-12-24T12:54:28.747Z"
+    "fetchDuration": 139,
+    "timestamp": 1798117128528,
+    "nextUpdate": "2026-12-25T12:58:48.528Z"
   }
 }
