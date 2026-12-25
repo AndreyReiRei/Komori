@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-24T12:58:48.528Z",
+    "lastUpdated": "2026-12-25T12:51:44.437Z",
     "season": "fall",
     "seasonName": "🍂 Осень",
     "year": 2026,
@@ -26,7 +26,7 @@
       "duration": 24,
       "score": 8.8,
       "scoreRaw": 88,
-      "popularity": 123488,
+      "popularity": 123727,
       "genres": [
         "Экшен",
         "Фэнтези"
@@ -58,7 +58,7 @@
       "duration": 23,
       "score": 7.7,
       "scoreRaw": 77,
-      "popularity": 72185,
+      "popularity": 72505,
       "genres": [
         "Драма",
         "Романтика"
@@ -90,7 +90,7 @@
       "duration": 24,
       "score": 7.5,
       "scoreRaw": 75,
-      "popularity": 68104,
+      "popularity": 68347,
       "genres": [
         "Комедия",
         "Ecchi",
@@ -123,7 +123,7 @@
       "duration": 24,
       "score": 8.3,
       "scoreRaw": 83,
-      "popularity": 59443,
+      "popularity": 59578,
       "genres": [
         "Романтика",
         "Повседневность",
@@ -141,40 +141,6 @@
       "order": 4
     },
     {
-      "id": "anilist-213805",
-      "title": "The Ramparts of Ice Season 2",
-      "nativeTitle": "氷の城壁 第2期",
-      "excerpt": "Koyuki, the isolated girl; Miki, the former school idol; Minato, the guy with no concept of personal space; and Youta, the gentle basketball player. Clumsy, frustrating, yet deeply endearing — this co...",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213805-Nokui3uWlIlw.png",
-      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213805-Nokui3uWlIlw.png",
-      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/213805-DKKoBepaY2bj.jpg",
-      "type": "📺 Сериал",
-      "format": "TV",
-      "status": "▶️ Выходит",
-      "episodes": "13 эп.",
-      "episodesCount": 13,
-      "duration": 25,
-      "score": 8.4,
-      "scoreRaw": 84,
-      "popularity": 48591,
-      "genres": [
-        "Комедия",
-        "Драма",
-        "Романтика",
-        "Повседневность"
-      ],
-      "studios": [
-        "Studio KAI",
-        "TBS"
-      ],
-      "source": "AniList",
-      "sourceUrl": "https://anilist.co/anime/213805",
-      "trailerUrl": "https://www.youtube.com/watch?v=VvzeL7UMCE8",
-      "season": "FALL",
-      "seasonYear": 2026,
-      "order": 5
-    },
-    {
       "id": "anilist-178083",
       "title": "Tokyo Revengers: War of the Three Titans Arc",
       "nativeTitle": "東京リベンジャーズ 三天戦争編",
@@ -190,7 +156,7 @@
       "duration": 24,
       "score": 7.8,
       "scoreRaw": 78,
-      "popularity": 44621,
+      "popularity": 44712,
       "genres": [
         "Экшен",
         "Драма",
@@ -206,7 +172,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=Nm21TTXUkf4",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 6
+      "order": 5
     },
     {
       "id": "anilist-206949",
@@ -224,7 +190,7 @@
       "duration": 24,
       "score": 7.3,
       "scoreRaw": 73,
-      "popularity": 38892,
+      "popularity": 39011,
       "genres": [
         "Экшен",
         "Фэнтези"
@@ -238,7 +204,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=gxG4vntLtbk",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 7
+      "order": 6
     },
     {
       "id": "anilist-186541",
@@ -256,7 +222,7 @@
       "duration": 24,
       "score": 6.8,
       "scoreRaw": 68,
-      "popularity": 37731,
+      "popularity": 37863,
       "genres": [
         "Экшен",
         "Комедия",
@@ -272,7 +238,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=Z9ofT53sz2U",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 8
+      "order": 7
     },
     {
       "id": "anilist-206814",
@@ -288,9 +254,9 @@
       "episodes": "23 мин.",
       "episodesCount": null,
       "duration": 23,
-      "score": 8,
-      "scoreRaw": 80,
-      "popularity": 35807,
+      "score": 7.9,
+      "scoreRaw": 79,
+      "popularity": 35882,
       "genres": [
         "Экшен",
         "Приключения",
@@ -305,12 +271,44 @@
       "trailerUrl": "https://www.youtube.com/watch?v=CFgEL7ei8VE",
       "season": "FALL",
       "seasonYear": 2026,
+      "order": 8
+    },
+    {
+      "id": "anilist-205896",
+      "title": "Full Clearing Another World under a Goddess with Zero Believers",
+      "nativeTitle": "信者ゼロの女神サマと始める異世界攻略",
+      "excerpt": "RPG player Makoto Takatsuki is hurled into another world with awful skills and stats. But he soon meets a goddess named Noah, who asks him to become her 1st believer in return for blessings. (Source:...",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
+      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx205896-ElrV8oVAsuax.jpg",
+      "bannerImage": null,
+      "type": "📺 Сериал",
+      "format": "TV",
+      "status": "▶️ Выходит",
+      "episodes": "12 эп.",
+      "episodesCount": 12,
+      "duration": 24,
+      "score": 6.5,
+      "scoreRaw": 65,
+      "popularity": 32274,
+      "genres": [
+        "Приключения",
+        "Фэнтези"
+      ],
+      "studios": [
+        "HORNETS",
+        "NBCUniversal Entertainment Japan"
+      ],
+      "source": "AniList",
+      "sourceUrl": "https://anilist.co/anime/205896",
+      "trailerUrl": "https://www.youtube.com/watch?v=qlMB8vSpLzc",
+      "season": "FALL",
+      "seasonYear": 2026,
       "order": 9
     }
   ],
   "debug": {
-    "fetchDuration": 139,
-    "timestamp": 1798117128528,
-    "nextUpdate": "2026-12-25T12:58:48.528Z"
+    "fetchDuration": 179,
+    "timestamp": 1798203104437,
+    "nextUpdate": "2026-12-26T12:51:44.437Z"
   }
 }
