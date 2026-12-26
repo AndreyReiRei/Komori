@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-25T12:51:44.437Z",
+    "lastUpdated": "2026-12-26T12:09:51.123Z",
     "season": "fall",
     "seasonName": "🍂 Осень",
     "year": 2026,
@@ -26,7 +26,7 @@
       "duration": 24,
       "score": 8.8,
       "scoreRaw": 88,
-      "popularity": 123727,
+      "popularity": 123997,
       "genres": [
         "Экшен",
         "Фэнтези"
@@ -41,38 +41,6 @@
       "season": "FALL",
       "seasonYear": 2026,
       "order": 1
-    },
-    {
-      "id": "anilist-205909",
-      "title": "Firefly Wedding",
-      "nativeTitle": "ホタルの嫁入り",
-      "excerpt": "On the surface, Satoko has it all—she’s beautiful, the daughter of a nobleman, and at a prime age for marriage. Unfortunately, she is also quite ill and only has a short time left to live. Before she...",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
-      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx205909-DM0fAzNQulod.jpg",
-      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/205909-hGeuFYrdhf9S.jpg",
-      "type": "📺 Сериал",
-      "format": "TV",
-      "status": "▶️ Выходит",
-      "episodes": "12 эп.",
-      "episodesCount": 12,
-      "duration": 23,
-      "score": 7.7,
-      "scoreRaw": 77,
-      "popularity": 72505,
-      "genres": [
-        "Драма",
-        "Романтика"
-      ],
-      "studios": [
-        "david production",
-        "Fuji TV"
-      ],
-      "source": "AniList",
-      "sourceUrl": "https://anilist.co/anime/205909",
-      "trailerUrl": "https://www.youtube.com/watch?v=Ex9LrBK-7hk",
-      "season": "FALL",
-      "seasonYear": 2026,
-      "order": 2
     },
     {
       "id": "anilist-191656",
@@ -90,7 +58,7 @@
       "duration": 24,
       "score": 7.5,
       "scoreRaw": 75,
-      "popularity": 68347,
+      "popularity": 68632,
       "genres": [
         "Комедия",
         "Ecchi",
@@ -105,7 +73,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=VTRVLnzhl90",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 3
+      "order": 2
     },
     {
       "id": "anilist-189123",
@@ -123,7 +91,7 @@
       "duration": 24,
       "score": 8.3,
       "scoreRaw": 83,
-      "popularity": 59578,
+      "popularity": 59698,
       "genres": [
         "Романтика",
         "Повседневность",
@@ -138,41 +106,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=hJ6Y8PAOUk8",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 4
-    },
-    {
-      "id": "anilist-178083",
-      "title": "Tokyo Revengers: War of the Three Titans Arc",
-      "nativeTitle": "東京リベンジャーズ 三天戦争編",
-      "excerpt": "Sequel to Tokyo Revengers: Tenjiku-hen.",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178083-bg7pg6TCHwtG.jpg",
-      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx178083-bg7pg6TCHwtG.jpg",
-      "bannerImage": null,
-      "type": "📺 Сериал",
-      "format": "TV",
-      "status": "▶️ Выходит",
-      "episodes": "13 эп.",
-      "episodesCount": 13,
-      "duration": 24,
-      "score": 7.8,
-      "scoreRaw": 78,
-      "popularity": 44712,
-      "genres": [
-        "Экшен",
-        "Драма",
-        "Романтика",
-        "Сверхъестественное"
-      ],
-      "studios": [
-        "Pony Canyon",
-        "LIDENFILMS"
-      ],
-      "source": "AniList",
-      "sourceUrl": "https://anilist.co/anime/178083",
-      "trailerUrl": "https://www.youtube.com/watch?v=Nm21TTXUkf4",
-      "season": "FALL",
-      "seasonYear": 2026,
-      "order": 5
+      "order": 3
     },
     {
       "id": "anilist-206949",
@@ -190,7 +124,7 @@
       "duration": 24,
       "score": 7.3,
       "scoreRaw": 73,
-      "popularity": 39011,
+      "popularity": 39159,
       "genres": [
         "Экшен",
         "Фэнтези"
@@ -204,7 +138,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=gxG4vntLtbk",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 6
+      "order": 4
     },
     {
       "id": "anilist-186541",
@@ -222,7 +156,7 @@
       "duration": 24,
       "score": 6.8,
       "scoreRaw": 68,
-      "popularity": 37863,
+      "popularity": 37991,
       "genres": [
         "Экшен",
         "Комедия",
@@ -238,7 +172,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=Z9ofT53sz2U",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 7
+      "order": 5
     },
     {
       "id": "anilist-206814",
@@ -256,7 +190,7 @@
       "duration": 23,
       "score": 7.9,
       "scoreRaw": 79,
-      "popularity": 35882,
+      "popularity": 35960,
       "genres": [
         "Экшен",
         "Приключения",
@@ -271,7 +205,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=CFgEL7ei8VE",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 8
+      "order": 6
     },
     {
       "id": "anilist-205896",
@@ -289,7 +223,7 @@
       "duration": 24,
       "score": 6.5,
       "scoreRaw": 65,
-      "popularity": 32274,
+      "popularity": 32410,
       "genres": [
         "Приключения",
         "Фэнтези"
@@ -303,12 +237,79 @@
       "trailerUrl": "https://www.youtube.com/watch?v=qlMB8vSpLzc",
       "season": "FALL",
       "seasonYear": 2026,
+      "order": 7
+    },
+    {
+      "id": "anilist-152677",
+      "title": "The Detective Is Already Dead Season 2",
+      "nativeTitle": "探偵はもう、死んでいる。Season2",
+      "excerpt": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds a...",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
+      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx152677-gtJbgjE94lCN.png",
+      "bannerImage": null,
+      "type": "📺 Сериал",
+      "format": "TV",
+      "status": "▶️ Выходит",
+      "episodes": "13 эп.",
+      "episodesCount": 13,
+      "duration": 24,
+      "score": 6.9,
+      "scoreRaw": 69,
+      "popularity": 29218,
+      "genres": [
+        "Комедия",
+        "Драма",
+        "Детектив",
+        "Романтика"
+      ],
+      "studios": [
+        "KADOKAWA",
+        "ENGI"
+      ],
+      "source": "AniList",
+      "sourceUrl": "https://anilist.co/anime/152677",
+      "trailerUrl": "https://www.youtube.com/watch?v=8AnNxEp733c",
+      "season": "FALL",
+      "seasonYear": 2026,
+      "order": 8
+    },
+    {
+      "id": "anilist-204011",
+      "title": "PSYREN",
+      "nativeTitle": "PSYREN -サイレン-",
+      "excerpt": "One day, high schooler Ageha Yoshina picks up a mysterious “red phone card” left behind in a public telephone booth. A few days later, his childhood friend and classmate, Sakurako Amamiya—who possesse...",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204011-j45RZoqYbdZK.jpg",
+      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx204011-j45RZoqYbdZK.jpg",
+      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/204011-hBOwte9MzykA.jpg",
+      "type": "📺 Сериал",
+      "format": "TV",
+      "status": "▶️ Выходит",
+      "episodes": "10 эп.",
+      "episodesCount": 10,
+      "duration": 24,
+      "score": 6.9,
+      "scoreRaw": 69,
+      "popularity": 28109,
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фантастика"
+      ],
+      "studios": [
+        "Satelight",
+        "Shueisha"
+      ],
+      "source": "AniList",
+      "sourceUrl": "https://anilist.co/anime/204011",
+      "trailerUrl": "https://www.youtube.com/watch?v=fmUpSXFbSK0",
+      "season": "FALL",
+      "seasonYear": 2026,
       "order": 9
     }
   ],
   "debug": {
-    "fetchDuration": 179,
-    "timestamp": 1798203104437,
-    "nextUpdate": "2026-12-26T12:51:44.437Z"
+    "fetchDuration": 197,
+    "timestamp": 1798286991123,
+    "nextUpdate": "2026-12-27T12:09:51.123Z"
   }
 }
