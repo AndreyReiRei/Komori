@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-27T12:24:09.386Z",
+    "lastUpdated": "2026-12-28T15:11:27.037Z",
     "season": "fall",
     "seasonName": "🍂 Осень",
     "year": 2026,
@@ -43,40 +43,6 @@
       "order": 1
     },
     {
-      "id": "anilist-186541",
-      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "nativeTitle": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
-      "excerpt": "Sato Takahiro was an ordinary office worker and hobbyist gamer until the day he woke up on a spaceship–one that strangely resembled a craft from a favorite space-shooter game. With a decked-out ship,...",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
-      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx186541-caYpLsLmbCh7.jpg",
-      "bannerImage": null,
-      "type": "📺 Сериал",
-      "format": "TV",
-      "status": "▶️ Выходит",
-      "episodes": "13 эп.",
-      "episodesCount": 13,
-      "duration": 24,
-      "score": 6.8,
-      "scoreRaw": 68,
-      "popularity": 38147,
-      "genres": [
-        "Экшен",
-        "Комедия",
-        "Драма",
-        "Меха"
-      ],
-      "studios": [
-        "studio A-CAT",
-        "Aniplex"
-      ],
-      "source": "AniList",
-      "sourceUrl": "https://anilist.co/anime/186541",
-      "trailerUrl": "https://www.youtube.com/watch?v=Z9ofT53sz2U",
-      "season": "FALL",
-      "seasonYear": 2026,
-      "order": 2
-    },
-    {
       "id": "anilist-206814",
       "title": "Dragon Ball Super: Beerus",
       "nativeTitle": "ドラゴンボール超 ビルス",
@@ -107,39 +73,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=CFgEL7ei8VE",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 3
-    },
-    {
-      "id": "anilist-205896",
-      "title": "Full Clearing Another World under a Goddess with Zero Believers",
-      "nativeTitle": "信者ゼロの女神サマと始める異世界攻略",
-      "excerpt": "RPG player Makoto Takatsuki is hurled into another world with awful skills and stats. But he soon meets a goddess named Noah, who asks him to become her 1st believer in return for blessings. (Source:...",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
-      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx205896-ElrV8oVAsuax.jpg",
-      "bannerImage": null,
-      "type": "📺 Сериал",
-      "format": "TV",
-      "status": "▶️ Выходит",
-      "episodes": "12 эп.",
-      "episodesCount": 12,
-      "duration": 24,
-      "score": 6.5,
-      "scoreRaw": 65,
-      "popularity": 32574,
-      "genres": [
-        "Приключения",
-        "Фэнтези"
-      ],
-      "studios": [
-        "HORNETS",
-        "NBCUniversal Entertainment Japan"
-      ],
-      "source": "AniList",
-      "sourceUrl": "https://anilist.co/anime/205896",
-      "trailerUrl": "https://www.youtube.com/watch?v=qlMB8vSpLzc",
-      "season": "FALL",
-      "seasonYear": 2026,
-      "order": 4
+      "order": 2
     },
     {
       "id": "anilist-152677",
@@ -173,40 +107,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=8AnNxEp733c",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 5
-    },
-    {
-      "id": "anilist-204011",
-      "title": "PSYREN",
-      "nativeTitle": "PSYREN -サイレン-",
-      "excerpt": "One day, high schooler Ageha Yoshina picks up a mysterious “red phone card” left behind in a public telephone booth. A few days later, his childhood friend and classmate, Sakurako Amamiya—who possesse...",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204011-j45RZoqYbdZK.jpg",
-      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx204011-j45RZoqYbdZK.jpg",
-      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/204011-hBOwte9MzykA.jpg",
-      "type": "📺 Сериал",
-      "format": "TV",
-      "status": "▶️ Выходит",
-      "episodes": "10 эп.",
-      "episodesCount": 10,
-      "duration": 24,
-      "score": 6.9,
-      "scoreRaw": 69,
-      "popularity": 28193,
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фантастика"
-      ],
-      "studios": [
-        "Satelight",
-        "Shueisha"
-      ],
-      "source": "AniList",
-      "sourceUrl": "https://anilist.co/anime/204011",
-      "trailerUrl": "https://www.youtube.com/watch?v=fmUpSXFbSK0",
-      "season": "FALL",
-      "seasonYear": 2026,
-      "order": 6
+      "order": 3
     },
     {
       "id": "anilist-203275",
@@ -239,7 +140,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=z_aHrTag3Ig",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 7
+      "order": 4
     },
     {
       "id": "anilist-178868",
@@ -273,7 +174,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=67GqhfLw3ys",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 8
+      "order": 5
     },
     {
       "id": "anilist-218039",
@@ -291,7 +192,7 @@
       "duration": 1,
       "score": 6.6,
       "scoreRaw": 66,
-      "popularity": 9270,
+      "popularity": 9365,
       "genres": [
         "Экшен",
         "Сверхъестественное"
@@ -304,12 +205,111 @@
       "trailerUrl": "https://www.youtube.com/watch?v=kBmhvCPXEMg",
       "season": "FALL",
       "seasonYear": 2026,
+      "order": 6
+    },
+    {
+      "id": "anilist-212799",
+      "title": "The Seven Knights of the Marronnier Kingdom",
+      "nativeTitle": "マロニエ王国の七人の騎士",
+      "excerpt": "At the heart of a continent of eight kingdoms lies the Marronnier Kingdom. Its general, Baribara, has seven sons, each with a unique gift and serving as a knight commander. Bound by a single noble cau...",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212799-n7WDdic7IL1z.png",
+      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212799-n7WDdic7IL1z.png",
+      "bannerImage": null,
+      "type": "📺 Сериал",
+      "format": "TV",
+      "status": "▶️ Выходит",
+      "episodes": "20 эп.",
+      "episodesCount": 20,
+      "duration": 25,
+      "score": 7.2,
+      "scoreRaw": 72,
+      "popularity": 9079,
+      "genres": [
+        "Драма",
+        "Фэнтези",
+        "Романтика"
+      ],
+      "studios": [
+        "J.C.STAFF",
+        "NHK"
+      ],
+      "source": "AniList",
+      "sourceUrl": "https://anilist.co/anime/212799",
+      "trailerUrl": "https://www.youtube.com/watch?v=wk26nTxUzPY",
+      "season": "FALL",
+      "seasonYear": 2026,
+      "order": 7
+    },
+    {
+      "id": "anilist-187316",
+      "title": "Suikoden",
+      "nativeTitle": "幻想水滸伝",
+      "excerpt": "Riliu and Jowy have always fought side by side, dreaming of a future beyond the battlefield. But when war engulfs the Highland Kingdom, the childhood friends are swept into a struggle far greater than...",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187316-jucYCojVTjSY.jpg",
+      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx187316-jucYCojVTjSY.jpg",
+      "bannerImage": null,
+      "type": "📺 Сериал",
+      "format": "TV",
+      "status": "▶️ Выходит",
+      "episodes": "23 эп.",
+      "episodesCount": 23,
+      "duration": null,
+      "score": 5.6,
+      "scoreRaw": 56,
+      "popularity": 8829,
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези"
+      ],
+      "studios": [
+        "KONAMI animation",
+        "NBCUniversal Entertainment Japan"
+      ],
+      "source": "AniList",
+      "sourceUrl": "https://anilist.co/anime/187316",
+      "trailerUrl": "https://www.youtube.com/watch?v=m4T9VcBD0vo",
+      "season": "FALL",
+      "seasonYear": 2026,
+      "order": 8
+    },
+    {
+      "id": "anilist-209463",
+      "title": "From Far Away",
+      "nativeTitle": "彼方から",
+      "excerpt": "On her way home from school one day, Noriko is unexpectedly plunged into a strange and extraordinary fantasy world. Her troubles compound exponentially when she is rescued and befriended by a handsome...",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209463-Yxk2q10RXgg8.jpg",
+      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209463-Yxk2q10RXgg8.jpg",
+      "bannerImage": null,
+      "type": "📺 Сериал",
+      "format": "TV",
+      "status": "▶️ Выходит",
+      "episodes": "? эп.",
+      "episodesCount": null,
+      "duration": null,
+      "score": 7.1,
+      "scoreRaw": 71,
+      "popularity": 7240,
+      "genres": [
+        "Приключения",
+        "Фэнтези",
+        "Романтика"
+      ],
+      "studios": [
+        "Studio DEEN",
+        "Rakuten"
+      ],
+      "source": "AniList",
+      "sourceUrl": "https://anilist.co/anime/209463",
+      "trailerUrl": "https://www.youtube.com/watch?v=dLRKywRu3iM",
+      "season": "FALL",
+      "seasonYear": 2026,
       "order": 9
     }
   ],
   "debug": {
-    "fetchDuration": 158,
-    "timestamp": 1798374249386,
-    "nextUpdate": "2026-12-28T12:24:09.386Z"
+    "fetchDuration": 225,
+    "timestamp": 1798470687037,
+    "nextUpdate": "2026-12-29T15:11:27.037Z"
   }
 }
