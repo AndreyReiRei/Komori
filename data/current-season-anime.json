@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-28T15:11:27.037Z",
+    "lastUpdated": "2026-12-29T14:16:21.132Z",
     "season": "fall",
     "seasonName": "🍂 Осень",
     "year": 2026,
@@ -26,7 +26,7 @@
       "duration": 24,
       "score": 7.3,
       "scoreRaw": 73,
-      "popularity": 39302,
+      "popularity": 39624,
       "genres": [
         "Экшен",
         "Фэнтези"
@@ -58,7 +58,7 @@
       "duration": 23,
       "score": 7.9,
       "scoreRaw": 79,
-      "popularity": 36027,
+      "popularity": 36287,
       "genres": [
         "Экшен",
         "Приключения",
@@ -91,7 +91,7 @@
       "duration": 24,
       "score": 6.9,
       "scoreRaw": 69,
-      "popularity": 29256,
+      "popularity": 29355,
       "genres": [
         "Комедия",
         "Драма",
@@ -125,7 +125,7 @@
       "duration": null,
       "score": 5.2,
       "scoreRaw": 52,
-      "popularity": 16210,
+      "popularity": 16471,
       "genres": [
         "Экшен",
         "Приключения",
@@ -156,9 +156,9 @@
       "episodes": "23 мин.",
       "episodesCount": null,
       "duration": 23,
-      "score": 6.9,
-      "scoreRaw": 69,
-      "popularity": 13712,
+      "score": 6.8,
+      "scoreRaw": 68,
+      "popularity": 13753,
       "genres": [
         "Приключения",
         "Фэнтези",
@@ -192,7 +192,7 @@
       "duration": 1,
       "score": 6.6,
       "scoreRaw": 66,
-      "popularity": 9365,
+      "popularity": 9442,
       "genres": [
         "Экшен",
         "Сверхъестественное"
@@ -223,7 +223,7 @@
       "duration": 25,
       "score": 7.2,
       "scoreRaw": 72,
-      "popularity": 9079,
+      "popularity": 9200,
       "genres": [
         "Драма",
         "Фэнтези",
@@ -256,7 +256,7 @@
       "duration": null,
       "score": 5.6,
       "scoreRaw": 56,
-      "popularity": 8829,
+      "popularity": 8864,
       "genres": [
         "Экшен",
         "Приключения",
@@ -289,7 +289,7 @@
       "duration": null,
       "score": 7.1,
       "scoreRaw": 71,
-      "popularity": 7240,
+      "popularity": 7285,
       "genres": [
         "Приключения",
         "Фэнтези",
@@ -308,8 +308,8 @@
     }
   ],
   "debug": {
-    "fetchDuration": 225,
-    "timestamp": 1798470687037,
-    "nextUpdate": "2026-12-29T15:11:27.037Z"
+    "fetchDuration": 169,
+    "timestamp": 1798553781132,
+    "nextUpdate": "2026-12-30T14:16:21.132Z"
   }
 }
