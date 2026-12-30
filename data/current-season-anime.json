@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-29T14:16:21.132Z",
+    "lastUpdated": "2026-12-30T13:26:35.665Z",
     "season": "fall",
     "seasonName": "🍂 Осень",
     "year": 2026,
@@ -26,7 +26,7 @@
       "duration": 24,
       "score": 7.3,
       "scoreRaw": 73,
-      "popularity": 39624,
+      "popularity": 39816,
       "genres": [
         "Экшен",
         "Фэнтези"
@@ -58,7 +58,7 @@
       "duration": 23,
       "score": 7.9,
       "scoreRaw": 79,
-      "popularity": 36287,
+      "popularity": 36377,
       "genres": [
         "Экшен",
         "Приключения",
@@ -76,40 +76,6 @@
       "order": 2
     },
     {
-      "id": "anilist-152677",
-      "title": "The Detective Is Already Dead Season 2",
-      "nativeTitle": "探偵はもう、死んでいる。Season2",
-      "excerpt": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds a...",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
-      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx152677-gtJbgjE94lCN.png",
-      "bannerImage": null,
-      "type": "📺 Сериал",
-      "format": "TV",
-      "status": "▶️ Выходит",
-      "episodes": "13 эп.",
-      "episodesCount": 13,
-      "duration": 24,
-      "score": 6.9,
-      "scoreRaw": 69,
-      "popularity": 29355,
-      "genres": [
-        "Комедия",
-        "Драма",
-        "Детектив",
-        "Романтика"
-      ],
-      "studios": [
-        "KADOKAWA",
-        "ENGI"
-      ],
-      "source": "AniList",
-      "sourceUrl": "https://anilist.co/anime/152677",
-      "trailerUrl": "https://www.youtube.com/watch?v=8AnNxEp733c",
-      "season": "FALL",
-      "seasonYear": 2026,
-      "order": 3
-    },
-    {
       "id": "anilist-203275",
       "title": "Devils' Crest",
       "nativeTitle": "デモンズ・クレスト",
@@ -123,9 +89,9 @@
       "episodes": "? эп.",
       "episodesCount": null,
       "duration": null,
-      "score": 5.2,
-      "scoreRaw": 52,
-      "popularity": 16471,
+      "score": 5.1,
+      "scoreRaw": 51,
+      "popularity": 16598,
       "genres": [
         "Экшен",
         "Приключения",
@@ -140,7 +106,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=z_aHrTag3Ig",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 4
+      "order": 3
     },
     {
       "id": "anilist-178868",
@@ -158,7 +124,7 @@
       "duration": 23,
       "score": 6.8,
       "scoreRaw": 68,
-      "popularity": 13753,
+      "popularity": 13793,
       "genres": [
         "Приключения",
         "Фэнтези",
@@ -174,7 +140,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=67GqhfLw3ys",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 5
+      "order": 4
     },
     {
       "id": "anilist-218039",
@@ -192,7 +158,7 @@
       "duration": 1,
       "score": 6.6,
       "scoreRaw": 66,
-      "popularity": 9442,
+      "popularity": 9512,
       "genres": [
         "Экшен",
         "Сверхъестественное"
@@ -205,7 +171,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=kBmhvCPXEMg",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 6
+      "order": 5
     },
     {
       "id": "anilist-212799",
@@ -223,7 +189,7 @@
       "duration": 25,
       "score": 7.2,
       "scoreRaw": 72,
-      "popularity": 9200,
+      "popularity": 9238,
       "genres": [
         "Драма",
         "Фэнтези",
@@ -238,7 +204,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=wk26nTxUzPY",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 7
+      "order": 6
     },
     {
       "id": "anilist-187316",
@@ -256,7 +222,7 @@
       "duration": null,
       "score": 5.6,
       "scoreRaw": 56,
-      "popularity": 8864,
+      "popularity": 8881,
       "genres": [
         "Экшен",
         "Приключения",
@@ -271,7 +237,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=m4T9VcBD0vo",
       "season": "FALL",
       "seasonYear": 2026,
-      "order": 8
+      "order": 7
     },
     {
       "id": "anilist-209463",
@@ -289,7 +255,7 @@
       "duration": null,
       "score": 7.1,
       "scoreRaw": 71,
-      "popularity": 7285,
+      "popularity": 7299,
       "genres": [
         "Приключения",
         "Фэнтези",
@@ -304,12 +270,43 @@
       "trailerUrl": "https://www.youtube.com/watch?v=dLRKywRu3iM",
       "season": "FALL",
       "seasonYear": 2026,
+      "order": 8
+    },
+    {
+      "id": "anilist-215835",
+      "title": "Umayuru: Full Gate!",
+      "nativeTitle": "うまゆるふるげ〜と!",
+      "excerpt": "\"Umayuru\" is a short anime series featuring pint-sized Uma Musume! This time, it’s a \"Full-Gate\" three-minute race where *all* the Uma Musume take to the track! A super-sized, laid-back gathering with...",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215835-B0seSw93V5qM.png",
+      "imageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx215835-B0seSw93V5qM.png",
+      "bannerImage": null,
+      "type": "🌐 ONA",
+      "format": "ONA",
+      "status": "▶️ Выходит",
+      "episodes": "26 эп.",
+      "episodesCount": 26,
+      "duration": 3,
+      "score": 7.1,
+      "scoreRaw": 71,
+      "popularity": 3520,
+      "genres": [
+        "Комедия",
+        "Повседневность"
+      ],
+      "studios": [
+        "AtoriE"
+      ],
+      "source": "AniList",
+      "sourceUrl": "https://anilist.co/anime/215835",
+      "trailerUrl": "https://www.youtube.com/watch?v=rUHYbwZDVVI",
+      "season": "FALL",
+      "seasonYear": 2026,
       "order": 9
     }
   ],
   "debug": {
-    "fetchDuration": 169,
-    "timestamp": 1798553781132,
-    "nextUpdate": "2026-12-30T14:16:21.132Z"
+    "fetchDuration": 139,
+    "timestamp": 1798637195665,
+    "nextUpdate": "2026-12-31T13:26:35.665Z"
   }
 }
